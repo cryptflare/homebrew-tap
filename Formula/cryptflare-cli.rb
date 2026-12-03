@@ -18,9 +18,9 @@
 class CryptflareCli < Formula
   desc "Manage CryptFlare secrets, pods, and environments from the terminal"
   homepage "https://cryptflare.com/cli"
-  url "https://registry.npmjs.org/@cryptflare/cli/-/cli-0.12.0.tgz"
-  version "0.12.0"
-  sha256 "b9366d10699bec438a257502ffea6c3ab5a371c2da4fb09878fd3fde0eaaf589"
+  url "https://registry.npmjs.org/@cryptflare/cli/-/cli-0.13.1.tgz"
+  version "0.13.1"
+  sha256 "dea89fe8a3b81df2f0d8d0b1b2f6b3b90f9c209b53cf7ce312b498f7df3d3c75"
   license "Apache-2.0"
 
   depends_on "node@22"
